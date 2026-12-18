@@ -41,7 +41,7 @@ p{margin:0 0 16px}
 .gnav .cta{background:var(--eu-coral-600);color:#fff;padding:10px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;white-space:nowrap}
 .gnav .cta:hover{background:var(--eu-coral-700);color:#fff}
 .menu-btn{display:none;background:none;border:0;color:#fff;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
-@media(max-width:1020px){
+@media(max-width:1100px){
  .menu-btn{display:block}
  .gnav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--eu-navy-700);flex-direction:column;align-items:stretch;padding:8px 24px 24px;gap:0}
  .gnav.open{display:flex}

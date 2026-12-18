@@ -1,4 +1,4 @@
-/* eureka///CONSULTING 計測スクリプト（2026-11-07）
+/* eureka///CONSULTING 計測スクリプト（2026-11-07、12-18 ダウンロードの計測を追加）
    1) GA4：ページビュー＋コンバージョンのクリック（予約・お問い合わせフォーム・資料請求フォーム）＋CTAの位置＋スクロール
    2) 訪問者ごとの記録：訪問者ID・何回目の来訪か・見たページ・滞在時間・どのCTAを押したかを Apps Script（スプレッドシート）へ送る
    3) Googleフォームへ訪問者IDを自動入力し、問い合わせと閲覧履歴をつなぐ
@@ -82,13 +82,13 @@
     var key = k === 'contact_form' ? FE.contact : k === 'document_form' ? FE.document : '';
     if (key) { try { var u = new URL(a.href); u.searchParams.set('usp', 'pp_url'); u.searchParams.set(key, vid); a.href = u.toString(); } catch (e) {} }
   });
-  var EV = { booking: 'booking_click', contact_form: 'contact_form_click', document_form: 'document_form_click', email: 'email_click', phone: 'phone_click' };
+  var EV = { booking: 'booking_click', contact_form: 'contact_form_click', document_form: 'document_form_click', email: 'email_click', phone: 'phone_click', download: 'file_download' };
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var k = kind(a); var loc = where(a); var label = (a.textContent || '').trim().slice(0, 60);
     if (k) {
       ga(EV[k], { cta_location: loc, link_text: label, page_path: location.pathname, link_url: a.href.split('?')[0] });
-      ga('generate_lead', { lead_type: k, cta_location: loc });
+      if (k !== 'download') ga('generate_lead', { lead_type: k, cta_location: loc });
       send('cv_click', { cv: k, cta_location: loc, label: label });
     } else if (a.classList.contains('btn-red') || a.classList.contains('btn-navy') || a.classList.contains('btn-sub') || a.classList.contains('door') || a.classList.contains('more')) {
       ga('cta_click', { cta_location: loc, link_text: label, page_path: location.pathname });

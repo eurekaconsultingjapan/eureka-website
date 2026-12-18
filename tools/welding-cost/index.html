@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>溶接の工数・加工費 計算ツール（無料）｜溶接長から時間と1mあたりの単価を出す | eureka///CONSULTING</title>
+<meta name="description" content="溶接長・1mあたりのアーク時間・アークタイム率・段取り時間を入れるだけで、溶接の工数と加工費、1mあたりの単価の目安を計算する無料ツール。溶接が延びたときに利益がいくら減るかも確かめられます。登録不要。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/tools.css?v=20261218">
+<!--OPT-HEAD-->
+<link rel="canonical" href="https://www.eureka-consult.com/tools/welding-cost/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#072136">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="eureka///CONSULTING"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="溶接の工数・加工費 計算ツール（無料）｜溶接長から時間と1mあたりの単価を出す | eureka///CONSULTING"><meta property="og:description" content="溶接長・1mあたりのアーク時間・アークタイム率・段取り時間を入れるだけで、溶接の工数と加工費、1mあたりの単価の目安を計算する無料ツール。溶接が延びたときに利益がいくら減るかも確かめられます。登録不要。"><meta property="og:url" content="https://www.eureka-consult.com/tools/welding-cost/"><meta property="og:image" content="https://www.eureka-consult.com/assets/og-mitsumori.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "url": "https://www.eureka-consult.com/tools/welding-cost/", "name": "溶接の工数・加工費 計算ツール（無料）｜溶接長から時間と1mあたりの単価を出す | eureka///CONSULTING", "description": "溶接長・1mあたりのアーク時間・アークタイム率・段取り時間を入れるだけで、溶接の工数と加工費、1mあたりの単価の目安を計算する無料ツール。溶接が延びたときに利益がいくら減るかも確かめられます。登録不要。", "inLanguage": "ja", "dateModified": "2026-12-18", "publisher": {"@id": "https://www.eureka-consult.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://www.eureka-consult.com/"}, {"@type": "ListItem", "position": 2, "name": "無料ツール", "item": "https://www.eureka-consult.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "溶接の工数・加工費計算", "item": "https://www.eureka-consult.com/tools/welding-cost/"}]}, {"@type": "WebApplication", "name": "溶接の工数・加工費 計算ツール", "url": "https://www.eureka-consult.com/tools/welding-cost/", "description": "溶接長・1mあたりのアーク時間・アークタイム率・段取り時間を入れるだけで、溶接の工数と加工費、1mあたりの単価の目安を計算する無料ツール。溶接が延びたときに利益がいくら減るかも確かめられます。登録不要。", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "provider": {"@id": "https://www.eureka-consult.com/#org"}}, {"@type": "FAQPage", "@id": "https://www.eureka-consult.com/tools/welding-cost/#faq", "mainEntity": [{"@type": "Question", "name": "入力した数字はどこかに送信されますか？", "acceptedAnswer": {"@type": "Answer", "text": "送信されません。計算はお使いのブラウザの中だけで行います。"}}, {"@type": "Question", "name": "アークタイム率がわかりません。", "acceptedAnswer": {"@type": "Answer", "text": "まずは初期値の35％で計算し、20％や25％でも計算して幅で見てください。一品物では低めになることがあります。実際の値は、本溶接をしている作業を30分ほど見て「アークが出ていた時間 ÷ 見ていた時間」で求められます（段取りと仮付けの時間は含めません）。"}}, {"@type": "Question", "name": "1mあたりのアーク時間は、どう決めればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "よくある継手を3本ほど、ストップウォッチで測るのが確実です。初期値の3分は、鉄の半自動溶接・下向き・1パスを想定した計算例で、脚長・姿勢・材質・溶接方法で変わります。TIG溶接や上向き・立向きの姿勢では長くなります。"}}, {"@type": "Question", "name": "溶接の単価は、1mあたりいくらが相場ですか？", "acceptedAnswer": {"@type": "Answer", "text": "脚長・姿勢・材質・検査の有無で大きく変わるため、一律の相場はお示しできません。このツールで自社の時間とチャージから1mあたりの単価を出し、過去の見積と比べてみてください。"}}, {"@type": "Question", "name": "材料（ワイヤ・ガス）の費用は入っていますか？", "acceptedAnswer": {"@type": "Answer", "text": "このツールは時間と加工費だけを計算します。ワイヤやガスの費用は、チャージに含めている工場と別に積む工場があります。別に積む場合は、出た加工費に足してください。"}}]}]}</script>
+<!--/OPT-HEAD-->
+</head>
+<body data-page="tool_welding_cost" data-opt="1">
+<header class="site-header"><div class="wrap">
+<a class="brand wm" href="../../index.html" aria-label="eureka///CONSULTING トップ">eureka<span class="s">///</span>CONSULTING</a>
+<button class="menu-btn" aria-label="メニューを開く" onclick="document.querySelector('.gnav').classList.toggle('open')">メニュー</button>
+<nav class="gnav"><div class="dd"><a href="../../services/index.html">サービス</a><div class="dd-menu">
+<a href="../../services/new-business/index.html">新規事業立ち上げ・PMF支援<small>スタートアップ・SaaS・中小企業様</small></a>
+<a href="../../services/growth/index.html">既存事業成長支援<small>スタートアップ・SaaS・中小企業様</small></a>
+<a href="../../services/mitsumori/index.html">採算見積（β版）<small>製缶・溶接・板金の工場様</small></a></div></div>
+<a href="../../tools/index.html">無料ツール</a><a href="../../projects/index.html">事例</a><a href="../../price/index.html">料金</a><a href="../../about/index.html">私たちについて</a><a href="../../topics/index.html">お知らせ</a>
+<a class="cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3B_Oknvu9D6HwfgpC72u31F6hANczH7InZVVF3t31bd68LSMf8ciK-EhYN6NQKPqj9R4vx3wLi" target="_blank" rel="noopener">無料相談を予約する</a></nav>
+</div></header>
+<main>
+<div class="page-head"><nav class="crumb" aria-label="パンくずリスト"><ol><li><a href="../../index.html">トップ</a></li><li><a href="../../tools/index.html">無料ツール</a></li><li aria-current="page">溶接の工数・加工費計算</li></ol></nav><p class="sub">無料ツール　製缶・溶接・板金の工場様向け</p><h1>溶接の工数・加工費 計算ツール</h1>
+<p>溶接長と1mあたりの時間を入れるだけで、<span class="hl">溶接の工数・加工費・1mあたりの単価の目安</span>がわかります。登録不要・入力内容は送信されません。</p><div class="tl-quick"><p><b>溶接の工数の出し方</b>：アークを出している時間だけでなく、仮付け・移動・歪み取りまで含めて読みます。</p><p>溶接の工数 ＝ 段取り・仮付け ＋（溶接長 × 1mあたりのアーク時間 ÷ アークタイム率）＋ 歪み取り・仕上げ</p></div></div>
+<section><div class="wrap">
+<div class="hr-tool" id="tl-tool">
+<div class="hr-grid">
+<label>溶接長の合計（m）<small>実際に付ける長さ。両側すみ肉は2本分、多層盛りはパス数分</small><input id="len" type="number" inputmode="decimal" value="12" min="0" step="0.1"></label>
+<label>1mあたりのアーク時間（分）<small>アークを出している時間。初期値は鉄・半自動・下向き・1パスの計算例</small><input id="arc" type="number" inputmode="decimal" value="3" min="0" step="0.1"></label>
+<label>アークタイム率（％）<small>本溶接を始めてから終わるまでの時間のうち、アークを出している割合</small><input id="atr" type="number" inputmode="decimal" value="35" min="1" max="100"></label>
+<label>段取り・仮付けの時間（分）<small>治具・位置決め・仮付け（本溶接の前）</small><input id="setup" type="number" inputmode="decimal" value="60" min="0"></label>
+<label>歪み取り・仕上げ（％）<small>溶接作業の時間に対する割合。焼け取り・酸洗なども</small><input id="fin" type="number" inputmode="decimal" value="20" min="0"></label>
+<label>見積に使うチャージ（円/時）<small>利益込みの時間単価</small><input id="charge" type="number" inputmode="decimal" value="5000" min="0"></label>
+<label>1時間あたりの原価（円）<small>原価アワーレート。<a href="../../tools/hourly-rate/index.html">計算ツールはこちら</a></small><input id="rate" type="number" inputmode="decimal" value="4200" min="0"></label>
+</div>
+<div class="hr-res">
+<div>溶接の工数<b id="r-hours">-</b><small id="r-hoursb">-</small></div>
+<div class="main">加工費（見積）<b id="r-price">-</b><small>工数 × チャージ</small></div>
+<div>1mあたりの単価<b id="r-perm">-</b><small>加工費 ÷ 溶接長</small></div>
+<div>見込み利益<b id="r-profit">-</b><small>加工費 − 工数 × 原価</small></div>
+</div>
+<p class="hr-break" id="r-break"></p>
+<div class="hr-sim">
+<h3>溶接が読みより延びたら、利益はいくら残る？</h3>
+<p>溶接作業と歪み取りが <input id="s-over" type="number" inputmode="decimal" value="20" min="0"> ％ 延びた場合</p>
+<p>残る利益 <span class="loss" id="s-profit">-</span></p>
+<p class="small" id="s-note"></p>
+</div>
+</div>
+<p class="small" style="margin-top:12px">※初期値は、鉄の半自動溶接・下向き・1パスを想定した計算の例です。1mあたりの時間とアークタイム率は、脚長・姿勢・材質・溶接方法・作業する人で変わります。ステンレスやアルミのTIG溶接では、1mあたりの時間が数倍になることがあります。自社で測った数字に置き換えてお使いください。</p>
+</div></section>
+<section class="gray"><div class="wrap">
+<h2 class="sec-title"><small>次の一歩</small><span>出した数字を、見積に使う</span></h2>
+<div class="tl-next">
+<div class="tl-next-main"><p class="lead">ここで出した数字を、案件ごとの見積にそのまま使えるのが、当社の見積ソフト「採算見積」です。</p>
+<p>図面と過去の見積・実績から工程別の工数と原価を出し、受ける前に利益が残るかを確かめられます。まずは画面をご覧ください。</p>
+<p style="margin:20px 0 0"><a class="btn-navy lg" href="../../services/mitsumori/index.html#screens" data-loc="tool_next">採算見積の画面を見る</a></p>
+<p class="small" style="margin-top:14px">自社の見積1件で一緒に試したい方は <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3B_Oknvu9D6HwfgpC72u31F6hANczH7InZVVF3t31bd68LSMf8ciK-EhYN6NQKPqj9R4vx3wLi" target="_blank" rel="noopener" data-loc="tool_next">30分の無料試算を予約</a>（オンライン・無料）</p></div>
+<div class="tl-next-side"><p class="lead">ほかの無料ツール</p><a class="tl-card" href="../../tools/hourly-rate/index.html" data-loc="tool_next"><b>アワーレート計算</b><span>1時間あたりの原価とチャージを出す</span></a><a class="tl-card" href="../../tools/akaji-line/index.html" data-loc="tool_next"><b>赤字ライン計算</b><span>この見積でいくら残るか、何時間で赤字かを出す</span></a><a class="tl-card" href="../../tools/steel-weight/index.html" data-loc="tool_next"><b>鋼材・板金の重量と材料費計算</b><span>寸法から重さと材料費を出す</span></a><a class="tl-card" href="../../tools/yojitsu-sheet/index.html" data-loc="tool_next"><b>見積と実績の記録シート</b><span>工程ごとのずれを残すExcel（登録不要）</span></a></div>
+</div></div></section>
+<section><div class="wrap art">
+<h2 id="about">溶接の見積の出し方と、時間を読むときの留意点</h2>
+<h3>溶接の見積は「時間 × チャージ」で決まる</h3>
+<div class="ans"><p>溶接の加工費は、基本的に<b>「かかる時間 × 1時間あたりのチャージ」</b>で決まります。難しいのは時間のほうです。同じ溶接長でも、脚長・姿勢・材質・継手の形、そして作業する人の腕で時間が変わるためです。</p></div>
+<h3>計算式</h3>
+<p class="fx">アーク時間 ＝ 溶接長 × 1mあたりのアーク時間<br>溶接作業の時間 ＝ アーク時間 ÷ アークタイム率<br>溶接の工数 ＝ 段取り・仮付け ＋ 溶接作業の時間 ＋ 歪み取り・仕上げ<br>加工費 ＝ 溶接の工数 × チャージ</p>
+<p>次の例（溶接長12m・1mあたり3分・アークタイム率35％・段取り60分・歪み取り20％・チャージ5,000円）で計算すると、下の表のとおりです。</p>
+<div class="tbl-wrap"><table>
+<tr><th>項目</th><th>計算</th><th>結果</th></tr>
+<tr><td>アーク時間</td><td>12m × 3分</td><td>36分</td></tr>
+<tr><td>溶接作業の時間</td><td>36分 ÷ 0.35</td><td>約103分</td></tr>
+<tr><td>歪み取り・仕上げ</td><td>約103分 × 20％</td><td>約21分</td></tr>
+<tr><td>溶接の工数</td><td>60分 ＋ 約103分 ＋ 約21分</td><td>約183分（約3.1時間）</td></tr>
+<tr><td>加工費</td><td>約183分 ÷ 60 × 5,000円</td><td>約15,300円（1mあたり約1,270円）</td></tr>
+</table></div>
+<h3>留意点①　アークを出している時間は、作業時間の一部</h3>
+<p>本溶接を始めてから終わるまでの時間には、部材の移動や反転、スラグやスパッタの除去、姿勢の変更、確認が含まれます。アークを出している時間だけで見積もると、時間が大きく足りなくなります。このうちアークを出している割合が「アークタイム率」です（段取りと仮付けは、このツールでは別の欄に入れます）。上の例では、アーク時間36分に対して作業時間は約103分になります。一品物では、この割合がもっと低くなることもあります。</p>
+<h3>溶接長の数え方</h3>
+<p>溶接長は、図面の溶接線の長さではなく<b>実際に付ける長さ</b>で数えます。両側のすみ肉溶接は2本分、多層盛りはパス数分、断続溶接は実際に付ける長さの合計です。</p>
+<h3>留意点②　1mあたりの単価は、条件で変わる</h3>
+<p>「溶接は1mいくら」と一律の単価で見積もる方法は速い反面、脚長が大きい・立向きや上向きがある・薄板で歪みやすい・ステンレスやアルミをTIGで付ける、といった案件で時間が足りなくなりがちです。<b>条件の違う継手は分けて計算し、足し合わせる</b>と読み違いが減ります。</p>
+<h3>留意点③　誰が溶接するかで、時間も原価も変わる</h3>
+<p>難しい溶接は社長やベテラン、それ以外は社員やパート、という分担の工場では、担当する人によって時間も時間単価も変わります。全員を同じ単価で計算すると、単価の高い人が長く関わる案件ほど、気づかないうちに利益が減ります。担当者ごとの単価は、<a href="../../tools/hourly-rate/index.html">アワーレート計算ツール</a>にその人の人件費を入れて計算すると、目安が出せます。</p>
+<h3>留意点④　歪み取りと仕上げは、読みより延びやすい</h3>
+<p>製品によっては、歪み取りや仕上げに溶接と同じくらいの時間がかかります。ステンレスでは、焼け取り・酸洗・バフ仕上げが加わります。読みより延びると、そのぶんが利益から減ります。このツールでは、溶接作業の時間に対する割合で入れられます。</p>
+<h3>終わったら、見積の時間と実際の時間を比べる</h3>
+<p>溶接は、読みが外れやすい工程です。だからこそ、終わった案件で「見積は何時間、実際は何時間」を残しておくと、次の見積で使える自社の数字になります。記録には<a href="../../tools/yojitsu-sheet/index.html">見積と実績の記録シート（Excel・無料）</a>を、延びた場合の利益の確認には<a href="../../tools/akaji-line/index.html">赤字ライン計算ツール</a>をお使いください。</p>
+<p>当社の見積ソフト<a href="../../services/mitsumori/yosetsu/index.html">「採算見積」</a>は、似た過去案件の「見積と実績のずれ」を溶接など延びやすい工程にだけ反映し、受ける前に利益が残るかを確かめられる見積ソフトです（現在、先行導入を受付中）。</p>
+</div></section>
+<section class="white"><div class="wrap"><h2 class="sec-title"><span>よくあるご質問</span></h2><div class="faq" style="margin-top:32px"><details><summary>入力した数字はどこかに送信されますか？</summary><p>送信されません。計算はお使いのブラウザの中だけで行います。</p></details><details><summary>アークタイム率がわかりません。</summary><p>まずは初期値の35％で計算し、20％や25％でも計算して幅で見てください。一品物では低めになることがあります。実際の値は、本溶接をしている作業を30分ほど見て「アークが出ていた時間 ÷ 見ていた時間」で求められます（段取りと仮付けの時間は含めません）。</p></details><details><summary>1mあたりのアーク時間は、どう決めればよいですか？</summary><p>よくある継手を3本ほど、ストップウォッチで測るのが確実です。初期値の3分は、鉄の半自動溶接・下向き・1パスを想定した計算例で、脚長・姿勢・材質・溶接方法で変わります。TIG溶接や上向き・立向きの姿勢では長くなります。</p></details><details><summary>溶接の単価は、1mあたりいくらが相場ですか？</summary><p>脚長・姿勢・材質・検査の有無で大きく変わるため、一律の相場はお示しできません。このツールで自社の時間とチャージから1mあたりの単価を出し、過去の見積と比べてみてください。</p></details><details><summary>材料（ワイヤ・ガス）の費用は入っていますか？</summary><p>このツールは時間と加工費だけを計算します。ワイヤやガスの費用は、チャージに含めている工場と別に積む工場があります。別に積む場合は、出た加工費に足してください。</p></details></div></div></section>
+<script>
+(function(){
+function calc(v){var arc=v.len*v.arc;var weld=v.atr>0?arc/(v.atr/100):0;var fin=weld*v.fin/100;var min=v.setup+weld+fin;var h=min/60;
+var price=h*v.charge;var cost=h*v.rate;var h2=(v.setup+(weld+fin)*(1+v.over/100))/60;
+return {arc:arc,weld:weld,fin:fin,min:min,hours:h,price:price,perM:v.len>0?price/v.len:0,profit:price-cost,hours2:h2,profit2:price-h2*v.rate};}
+if(typeof module!=='undefined'){module.exports=calc;return}
+var $=function(i){return document.getElementById(i)};var y=function(n){return (n<0?'−':'')+Math.abs(Math.round(n)).toLocaleString('ja-JP')+'円'};var r1=function(n){return Math.round(n*10)/10};var used=false;
+try{var sc=localStorage.getItem('eu_cost_rate'),sq=localStorage.getItem('eu_quote_rate');if(sc&&+sc>0)$('rate').value=Math.round(+sc);if(sq&&+sq>0)$('charge').value=Math.round(+sq);}catch(e){}
+function run(){var g=function(i){return +$(i).value||0};var r=calc({len:g('len'),arc:g('arc'),atr:Math.min(g('atr'),100),setup:g('setup'),fin:g('fin'),charge:g('charge'),rate:g('rate'),over:g('s-over')});
+$('r-hours').textContent=r1(r.hours)+'時間';$('r-hoursb').textContent='約'+Math.round(r.min)+'分';
+$('r-price').textContent=y(r.price);$('r-perm').textContent=y(r.perM);$('r-profit').textContent=y(r.profit);
+$('r-break').textContent='内訳：段取り・仮付け '+Math.round(g('setup'))+'分／溶接作業 '+Math.round(r.weld)+'分（うちアーク '+Math.round(r.arc)+'分）／歪み取り・仕上げ '+Math.round(r.fin)+'分';
+$('s-profit').textContent=y(r.profit2)+(r.profit2<0?'（赤字）':'');
+$('s-note').textContent='工数は '+r1(r.hours)+'時間 → '+r1(r.hours2)+'時間。増えた '+r1(r.hours2-r.hours)+'時間 × 原価 '+y(g('rate'))+' ＝ '+y((r.hours2-r.hours)*g('rate'))+' が利益から減ります';}
+document.querySelectorAll('#tl-tool input').forEach(function(e){e.addEventListener('input',function(){run();if(!used){used=true;try{window.gtag&&gtag('event','tool_use',{tool:'welding_cost'})}catch(x){}}})});run();
+})();
+
+</script>
+</main>
+<section class="cta-band"><div class="wrap">
+<h2>まずは30分、無料でご相談ください</h2>
+<p>いまのお悩みをうかがい、進め方と費用の目安をお伝えします。売り込みのためのお時間ではありません。</p>
+<div class="acts"><div><a class="btn-red" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3B_Oknvu9D6HwfgpC72u31F6hANczH7InZVVF3t31bd68LSMf8ciK-EhYN6NQKPqj9R4vx3wLi" target="_blank" rel="noopener">30分の無料相談を予約する</a><span class="btn-note">＼ 1分で予約できます ／</span></div>
+<div><a class="btn-sub lg on-navy" href="https://docs.google.com/forms/d/e/1FAIpQLSel-Zq9kwmIol1e28VQvgzaTOfnwakEaqRWg9Myn3HAryfnyw/viewform" target="_blank" rel="noopener">サービス資料をダウンロードする</a><span class="btn-note">無料・フォーム入力のみ</span></div></div>
+</div></section>
+<footer class="site-footer"><div class="wrap">
+<div><a class="logo wm" href="../../index.html">eureka<span class="s">///</span>CONSULTING</a><div class="addr">〒221-0056<br>神奈川県横浜市神奈川区金港町5-14<br>クアドリフォリオ8階<br>info@eureka-consult.com</div></div>
+<div><h4>サービス</h4><ul><li><a href="../../services/new-business/index.html">新規事業立ち上げ・PMF支援</a></li><li><a href="../../services/growth/index.html">既存事業成長支援</a></li><li><a href="../../services/mitsumori/index.html">採算見積（製缶・溶接・板金向け）</a></li><li><a href="../../price/index.html">料金</a></li></ul></div>
+<div><h4>ご案内</h4><ul><li><a href="../../tools/index.html">無料ツール（工場様向け）</a></li><li><a href="../../projects/index.html">事例</a></li><li><a href="../../about/index.html">私たちについて</a></li><li><a href="../../topics/index.html">お知らせ</a></li><li><a href="../../documents/index.html">資料ダウンロード</a></li><li><a href="../../contact/index.html">無料相談・お問い合わせ</a></li></ul></div>
+<div class="copy"><span>© 2021–2026 eureka///CONSULTING</span><a href="../../privacypolicy/index.html">プライバシーポリシー</a></div>
+</div></footer>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6aeef355387e843c391f3c8e/1k6qmd29p';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+<!--OPT-BODY-->
+<div class="sticky-cta"><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3B_Oknvu9D6HwfgpC72u31F6hANczH7InZVVF3t31bd68LSMf8ciK-EhYN6NQKPqj9R4vx3wLi" target="_blank" rel="noopener">自社の見積1件で無料試算（30分）</a></div>
+<script src="../../assets/site-config.js?v=20261107c"></script><script src="../../assets/analytics.js?v=20261218" defer></script>
+<!--/OPT-BODY-->
+</body>
+</html>
