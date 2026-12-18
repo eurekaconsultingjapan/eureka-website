@@ -5,7 +5,7 @@
 ## サービス
 - [新規事業立ち上げ・PMF支援](https://www.eureka-consult.com/services/new-business/): 市場調査・アイデア発想、プロトタイピングによる検証、事業化戦略、立ち上げ後のグロースまで一貫支援
 - [既存事業成長支援](https://www.eureka-consult.com/services/growth/): 事業戦略、マーケティング・セールス・カスタマーサクセス・プロダクトの業務と組織の変革
-- [採算見積](https://www.eureka-consult.com/services/mitsumori/): 製缶・溶接・板金の工場向けの見積ソフト（旧称：見積アシスタント）。一品物・小ロットの見積を過去の見積と実績で裏づけ、受注前に採算が合うか（利益が残るか、何時間延びたら赤字か）を確認できる。ブラウザで動作、初期設定は代行、最短数営業日で利用開始。料金は相談のうえ案内
+- [採算見積](https://www.eureka-consult.com/services/mitsumori/): 製缶・溶接・板金の工場向けの見積ソフト（旧称：見積アシスタント）。一品物・小ロットの見積を過去の見積と実績で裏づけ、受注前に採算が合うか（利益が残るか、何時間延びたら赤字か）を確認できる。ブラウザで動作、初期設定は代行、最短数営業日で利用開始。料金は月額制・年間契約（金額は相談のうえ案内）
 - 業種別の案内: [製缶の見積](https://www.eureka-consult.com/services/mitsumori/seikan/) / [溶接の見積](https://www.eureka-consult.com/services/mitsumori/yosetsu/) / [板金の見積](https://www.eureka-consult.com/services/mitsumori/bankin/)
 
 ## 工場向けの無料ツール（登録不要・入力内容は送信されない）
