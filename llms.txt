@@ -17,6 +17,7 @@
 - [見積と実績の記録シート](https://www.eureka-consult.com/tools/yojitsu-sheet/): 工程ごとの見積時間と実績時間のずれを集計するExcelテンプレート（無料・登録不要）
 
 ## コラム（見積・原価）
+- [材料費・人件費の値上がり分を、見積に入れる金額で出す方法（備考の文例つき）](https://www.eureka-consult.com/topics/neagari-mitsumori/): 増えた1年分の費用÷1年間に請求できた加工時間で、時間チャージの上げ幅を出す。見積書の備考の文例つき
 - [見積の工数がずれて利益が消える3つの理由](https://www.eureka-consult.com/topics/mitsumori-profit/)
 - [製造業の見積ソフト・見積システム比較](https://www.eureka-consult.com/topics/mitsumori-system-erabikata/)
 - [見積の属人化を解消する3ステップ](https://www.eureka-consult.com/topics/mitsumori-zokujinka/)
